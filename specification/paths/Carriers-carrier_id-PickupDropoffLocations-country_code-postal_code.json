@@ -58,6 +58,9 @@
       },
       {
         "$ref": "#/components/parameters/query-filter-location_type"
+      },
+      {
+        "$ref": "#/components/parameters/query-filter-ignore_locker_availability"
       }
     ],
     "responses": {
