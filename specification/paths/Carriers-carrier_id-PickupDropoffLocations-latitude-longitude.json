@@ -32,6 +32,9 @@
         }
       },
       {
+        "$ref": "#/components/parameters/query-ignore_locker_availability"
+      },
+      {
         "name": "filter[radius]",
         "in": "query",
         "description": "Only return locations within the specified radius (in meters).",
@@ -57,9 +60,6 @@
       },
       {
         "$ref": "#/components/parameters/query-filter-location_type"
-      },
-      {
-        "$ref": "#/components/parameters/query-filter-ignore_locker_availability"
       }
     ],
     "responses": {

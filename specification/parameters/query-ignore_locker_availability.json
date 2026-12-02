@@ -1,5 +1,5 @@
 {
-  "name": "filter[ignore_locker_availability]",
+  "name": "ignore_locker_availability",
   "in": "query",
   "description": "Indicates whether lockers' current availability should be taken into account",
   "schema": {
