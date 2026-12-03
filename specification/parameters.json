@@ -188,6 +188,9 @@
   "query-filter-location_type": {
     "$ref": "./parameters/query-filter-location_type.json"
   },
+  "query-ignore_locker_availability": {
+    "$ref": "./parameters/query-ignore_locker_availability.json"
+  },
   "query-filter-return_tag": {
     "$ref": "./parameters/query-filter-return_tag.json"
   },
