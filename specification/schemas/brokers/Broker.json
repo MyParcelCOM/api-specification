@@ -59,7 +59,7 @@
                 "null"
               ],
               "format": "uri",
-              "pattern": "^https?://",
+              "pattern": "^(https?://|mailto:)",
               "maxLength": 255,
               "example": "https://help.myparcel.com",
               "description": "URL to knowledge base or FAQ"
@@ -70,7 +70,7 @@
                 "null"
               ],
               "format": "uri",
-              "pattern": "^https?://",
+              "pattern": "^(https?://|mailto:)",
               "maxLength": 255,
               "example": "mailto:info@myparcel.com",
               "description": "URL to create a new support ticket or mailto: link with email address"

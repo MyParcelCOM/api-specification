@@ -22,7 +22,6 @@
           "url": {
             "type": "string",
             "format": "uri",
-            "pattern": "^https?://",
             "maxLength": 255,
             "example": "https://foo.bar"
           },
