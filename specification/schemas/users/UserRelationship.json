@@ -27,7 +27,8 @@
       "properties": {
         "related": {
           "type": "string",
-          "format": "url",
+          "format": "uri",
+          "pattern": "^https?://",
           "example": "$API_HOST/users/6b341b44-f2f8-4c8b-b066-b8aa5c78ef6b"
         }
       }

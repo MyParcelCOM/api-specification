@@ -53,6 +53,7 @@
                   "redirect_url": {
                     "type": "string",
                     "format": "uri",
+                    "pattern": "^https?://",
                     "description": "The URL to redirect to after the user has authorized the connection. Required only for payment providers that authorize through OAuth2.",
                     "example": "https://example.com/mollie/oauth/callback"
                   }
@@ -88,6 +89,7 @@
                     "authorization_url": {
                       "type": "string",
                       "format": "uri",
+                      "pattern": "^https?://",
                       "example": "https://www.mollie.com/oauth2/authorize?client_id=app_12345678&redirect_uri=https%3A%2F%2Fexample.com%2Fmollie%2Foauth%2Fcallback&response_type=code"
                     }
                   }

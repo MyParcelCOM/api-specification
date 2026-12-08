@@ -22,6 +22,8 @@
             },
             "logo_url": {
               "type": "string",
+              "format": "uri",
+              "pattern": "^https?://",
               "example": "https://cdn.myparcel.com/images/myparcelcom-black.svg",
               "description": "Logo image URL"
             },

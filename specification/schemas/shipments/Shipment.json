@@ -145,6 +145,8 @@
                 "string",
                 "null"
               ],
+              "format": "uri",
+              "pattern": "^https?://",
               "example": "$TRACKING_PAGE_HOST/shop_name/tracking_code/postal_code",
               "description": "Tracking page url."
             },

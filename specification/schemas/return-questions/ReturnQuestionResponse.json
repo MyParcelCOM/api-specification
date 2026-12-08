@@ -26,7 +26,8 @@
           "properties": {
             "self": {
               "type": "string",
-              "format": "url",
+              "format": "uri",
+              "pattern": "^https?://",
               "example": "$API_HOST/returns/v1/questions/ad7acb4d-a980-40d4-acda-c8b2eddc4426"
             }
           }

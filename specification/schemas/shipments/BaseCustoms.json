@@ -119,6 +119,8 @@
           "properties": {
             "checkout_url": {
               "type": "string",
+              "format": "uri",
+              "pattern": "^https?://",
               "description": "Endpoint that generates a payment checkout URL.",
               "example": "https://api.myparcel.com/shipping/v2/shipments/{shipmentId}/payment-checkout-url/{paymentId}"
             },

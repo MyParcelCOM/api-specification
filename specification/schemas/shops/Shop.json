@@ -144,6 +144,8 @@
                             "string",
                             "null"
                           ],
+                          "format": "uri",
+                          "pattern": "^https?://",
                           "example": "https://myparcel.com/seasonal-sample-sale",
                           "description": "An external link that can be accessed by clicking the footer image"
                         }
@@ -204,6 +206,8 @@
             },
             "return_portal_url": {
               "type": "string",
+              "format": "uri",
+              "pattern": "^https?://",
               "readOnly": true,
               "example": "https://return.myparcel.com/my-shop",
               "description": "The URL used for the return portal for this shop. If not set, defaults to the return portal domain of the broker followed by the shop's name. E.g. `https://return.myparcel.com/my-shop`"

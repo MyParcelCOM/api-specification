@@ -53,7 +53,8 @@
           "properties": {
             "self": {
               "type": "string",
-              "format": "url",
+              "format": "uri",
+              "pattern": "^https?://",
               "example": "$API_HOST/manifests/ce7f6752-34e0-49a1-a832-bcc209450ea8"
             }
           }

@@ -31,7 +31,8 @@
           "properties": {
             "self": {
               "type": "string",
-              "format": "url",
+              "format": "uri",
+              "pattern": "^https?://",
               "example": "$API_HOST/rate-imports/82827d54-04ca-4d8a-a69f-3390fcd94546"
             }
           }
