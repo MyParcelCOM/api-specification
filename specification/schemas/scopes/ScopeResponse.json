@@ -28,7 +28,6 @@
             "self": {
               "type": "string",
               "format": "uri",
-              "pattern": "^https?://",
               "example": "$API_HOST/scopes/2103ad2b-815e-48d3-bb77-cf8482666dd6"
             }
           }

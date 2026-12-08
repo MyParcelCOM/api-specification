@@ -28,7 +28,6 @@
             "self": {
               "type": "string",
               "format": "uri",
-              "pattern": "^https?://",
               "example": "$API_HOST/service-options/4c675b1a-516c-4410-abff-d237fd45bcd0"
             }
           }

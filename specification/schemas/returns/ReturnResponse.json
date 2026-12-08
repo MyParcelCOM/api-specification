@@ -120,7 +120,6 @@
                 "checkout_url": {
                   "type": "string",
                   "format": "uri",
-                  "pattern": "^https?://",
                   "description": "The URL to the payment checkout page",
                   "example": "https://return.myparcel.com/My+Shop/11cc569c-4c4f-4a79-a52e-e4674b57b38e/payment/8ddfb83f-d600-49c7-b10e-66dd4dc7686a?hmac=0c504364df9d812f40b577c340bd66302a0062a52329d87372f0a32a73ab5658"
                 },
@@ -184,7 +183,6 @@
             "self": {
               "type": "string",
               "format": "uri",
-              "pattern": "^https?://",
               "example": "$API_HOST/returns/v1/returns/8ddfb83f-d600-49c7-b10e-66dd4dc7686a"
             }
           }

@@ -106,13 +106,11 @@
             "self": {
               "type": "string",
               "format": "uri",
-              "pattern": "^https?://",
               "example": "$API_HOST/shipments/7b808eee-bf1c-40cd-98f2-3c335a06417e"
             },
             "files": {
               "type": "string",
               "format": "uri",
-              "pattern": "^https?://",
               "example": "$API_HOST/shipments/7b808eee-bf1c-40cd-98f2-3c335a06417e/files"
             }
           }

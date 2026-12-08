@@ -90,32 +90,22 @@
                   "properties": {
                     "self": {
                       "type": "string",
-                      "format": "uri",
-                      "pattern": "^https?://",
                       "example": "$API_HOST/users?page[number]=3&page[size]=30"
                     },
                     "first": {
                       "type": "string",
-                      "format": "uri",
-                      "pattern": "^https?://",
                       "example": "$API_HOST/users?page[number]=1&page[size]=30"
                     },
                     "prev": {
                       "type": "string",
-                      "format": "uri",
-                      "pattern": "^https?://",
                       "example": "$API_HOST/users?page[number]=2&page[size]=30"
                     },
                     "next": {
                       "type": "string",
-                      "format": "uri",
-                      "pattern": "^https?://",
                       "example": "$API_HOST/users?page[number]=4&page[size]=30"
                     },
                     "last": {
                       "type": "string",
-                      "format": "uri",
-                      "pattern": "^https?://",
                       "example": "$API_HOST/users?page[number]=13&page[size]=30"
                     }
                   }

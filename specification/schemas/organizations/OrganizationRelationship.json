@@ -28,7 +28,6 @@
         "related": {
           "type": "string",
           "format": "uri",
-          "pattern": "^https?://",
           "example": "$API_HOST/organizations/9cdf86e8-333f-4ed9-bb31-4935c780c947"
         }
       }

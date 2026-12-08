@@ -29,7 +29,6 @@
             "self": {
               "type": "string",
               "format": "uri",
-              "pattern": "^https?://",
               "example": "$API_HOST/zones/57d04744-1eef-4347-a462-708319b11417"
             }
           }

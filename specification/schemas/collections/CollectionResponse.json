@@ -44,7 +44,6 @@
             "self": {
               "type": "string",
               "format": "uri",
-              "pattern": "^https?://",
               "example": "$API_HOST/collections/e26d781b-6c56-4be5-ae72-505db793d2bd"
             }
           }
