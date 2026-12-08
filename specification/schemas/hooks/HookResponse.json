@@ -43,7 +43,7 @@
           "properties": {
             "self": {
               "type": "string",
-              "format": "url",
+              "format": "uri",
               "example": "$API_HOST/hooks/99c2917a-8cbe-4e04-b4ce-e43263b20332"
             }
           }

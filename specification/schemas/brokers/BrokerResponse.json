@@ -41,7 +41,7 @@
           "properties": {
             "self": {
               "type": "string",
-              "format": "url",
+              "format": "uri",
               "example": "$API_HOST/brokers/a294ee55-bc94-4890-b734-afd56c158f95"
             }
           }

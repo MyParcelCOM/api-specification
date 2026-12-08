@@ -32,6 +32,8 @@
         "string",
         "null"
       ],
+      "format": "uri",
+      "pattern": "^https?://",
       "example": "https://myparcel.com/product.png",
       "description": "A link to an image of the item."
     },
@@ -79,6 +81,8 @@
             "properties": {
               "url": {
                 "type": "string",
+                "format": "uri",
+                "pattern": "^https?://",
                 "description": "A URL to the location where the image is saved",
                 "example": "https://cdn.myparcel.com/images/my-broken-return-item.jpg"
               }

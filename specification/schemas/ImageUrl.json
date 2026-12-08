@@ -4,6 +4,8 @@
     "null"
   ],
   "maxLength": 255,
+  "format": "uri",
+  "pattern": "^https?://",
   "example": "https://cdn.myparcel.com/images/myparcelcom-black.svg",
   "description": "An image URL"
 }

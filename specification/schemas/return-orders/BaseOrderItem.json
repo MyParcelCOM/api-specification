@@ -21,6 +21,8 @@
         "string",
         "null"
       ],
+      "format": "uri",
+      "pattern": "^https?://",
       "example": "https://myparcel.com/product.png",
       "description": "A link to an image of the item."
     },

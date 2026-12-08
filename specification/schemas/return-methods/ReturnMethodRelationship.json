@@ -27,7 +27,7 @@
       "properties": {
         "related": {
           "type": "string",
-          "format": "url",
+          "format": "uri",
           "example": "$API_HOST/returns/v1/return-methods/6e384059-1784-4954-b993-b3fe3260b02f"
         }
       }

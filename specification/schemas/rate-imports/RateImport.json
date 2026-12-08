@@ -20,6 +20,8 @@
       "properties": {
         "sheet_url": {
           "type": "string",
+          "format": "uri",
+          "pattern": "^https?://",
           "maxLength": 255,
           "description": "URL of the CSV file with service rates to be imported."
         },

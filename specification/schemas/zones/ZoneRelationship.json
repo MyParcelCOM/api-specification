@@ -27,7 +27,7 @@
       "properties": {
         "related": {
           "type": "string",
-          "format": "url",
+          "format": "uri",
           "example": "$API_HOST/zones/57d04744-1eef-4347-a462-708319b11417"
         }
       }

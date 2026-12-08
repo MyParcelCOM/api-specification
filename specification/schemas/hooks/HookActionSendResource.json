@@ -21,6 +21,7 @@
         "properties": {
           "url": {
             "type": "string",
+            "format": "uri",
             "maxLength": 255,
             "example": "https://foo.bar"
           },

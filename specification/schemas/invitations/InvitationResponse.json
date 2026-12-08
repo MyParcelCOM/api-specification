@@ -32,7 +32,7 @@
           "properties": {
             "self": {
               "type": "string",
-              "format": "url",
+              "format": "uri",
               "example": "$API_HOST/onboarding/v1/invitations/7c19fd47-9bdb-4d1d-97ba-1e39ee81f1d8"
             }
           }

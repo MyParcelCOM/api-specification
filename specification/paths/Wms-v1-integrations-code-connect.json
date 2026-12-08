@@ -53,6 +53,7 @@
                   "redirect_url": {
                     "type": "string",
                     "format": "uri",
+                    "pattern": "^https?://",
                     "description": "The URL to redirect to after the user has authorized the connection. Required only for payment providers that authorize through OAuth2.",
                     "example": "https://example.com/wms/oauth/callback"
                   }
@@ -85,6 +86,7 @@
                     "authorization_url": {
                       "type": "string",
                       "format": "uri",
+                      "pattern": "^https?://",
                       "example": "https://wms.com/authorize?client_id=6a4baca2-7b94-4987-9e4e-2283c22bac1d&redirect_uri=https://your_shop.com/authorize&response_type=code",
                       "description": "The URL to redirect the user to authorize the connection as part of a OAuth2 authorization code grant flow."
                     },

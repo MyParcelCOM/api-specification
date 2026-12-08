@@ -35,6 +35,8 @@
             },
             "logo_url": {
               "type": "string",
+              "format": "uri",
+              "pattern": "^https?://",
               "maxLength": 255,
               "example": "https://cdn.myparcel.com/images/myparcelcom-black.svg",
               "description": "Logo image URL",
@@ -45,6 +47,8 @@
             },
             "favicon_url": {
               "type": "string",
+              "format": "uri",
+              "pattern": "^https?://",
               "maxLength": 255,
               "example": "https://cdn.myparcel.com/images/favicon.png",
               "description": "Favicon image URL"
@@ -54,6 +58,8 @@
                 "string",
                 "null"
               ],
+              "format": "uri",
+              "pattern": "^(https?://|mailto:)",
               "maxLength": 255,
               "example": "https://help.myparcel.com",
               "description": "URL to knowledge base or FAQ"
@@ -63,6 +69,8 @@
                 "string",
                 "null"
               ],
+              "format": "uri",
+              "pattern": "^(https?://|mailto:)",
               "maxLength": 255,
               "example": "mailto:info@myparcel.com",
               "description": "URL to create a new support ticket or mailto: link with email address"

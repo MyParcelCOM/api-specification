@@ -73,7 +73,7 @@
           "properties": {
             "self": {
               "type": "string",
-              "format": "url",
+              "format": "uri",
               "example": "$API_HOST/returns/v1/reports/74a4a60c-cbc7-4552-9df6-b29953fd9028"
             }
           }

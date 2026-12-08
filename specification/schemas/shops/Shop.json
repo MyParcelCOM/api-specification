@@ -144,6 +144,7 @@
                             "string",
                             "null"
                           ],
+                          "format": "uri",
                           "example": "https://myparcel.com/seasonal-sample-sale",
                           "description": "An external link that can be accessed by clicking the footer image"
                         }

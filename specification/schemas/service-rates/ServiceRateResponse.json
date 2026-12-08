@@ -71,7 +71,7 @@
           "properties": {
             "self": {
               "type": "string",
-              "format": "url",
+              "format": "uri",
               "example": "$API_HOST/service-rates/c9ce29a4-6325-11e7-907b-a6006ad3dba0"
             }
           }
