@@ -12,6 +12,7 @@
     },
     "quantity": {
       "type": "integer",
+      "minimum": 1,
       "example": 2
     },
     "reason": {
