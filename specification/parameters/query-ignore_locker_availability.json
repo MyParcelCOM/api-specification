@@ -1,7 +1,7 @@
 {
   "name": "ignore_locker_availability",
   "in": "query",
-  "description": "Indicates whether lockers' current availability should be taken into account",
+  "description": "Indicates whether lockers' current availability should be taken into account. Interprets an empty value, 'true', 'yes', 'on' or '1' as true. Interprets 'false', 'no', 'off', '0' or any other string value as false. Only supported by carrier Instabee.",
   "schema": {
     "type": "boolean"
   },
